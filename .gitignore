@@ -1,0 +1,14 @@
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Logs & env
+*.log
+.env
+.env.local
+
+# Build & dependencies (for future scaffolding)
+node_modules/
+dist/
+target/
